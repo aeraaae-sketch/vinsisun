@@ -773,22 +773,16 @@
   }
 
   function openLightbox(imgEl) {
-    var overlay = document.getElementById('lightbox-overlay');
-    var img = document.getElementById('lightbox-img');
-    img.src = imgEl.getAttribute('src');
-    overlay.style.display = 'flex';
-  }
-  function closeLightbox() {
-    var overlay = document.getElementById('lightbox-overlay');
-    overlay.style.display = 'none';
-    document.getElementById('lightbox-img').src = '';
+    var src = imgEl.getAttribute('src');
+    var win = window.open();
+    if (win) {
+      win.document.write('<title>썸네일 원본</title><body style="margin:0;background:#111;display:flex;align-items:center;justify-content:center;min-height:100vh;"><img src="' + src + '" style="max-width:100%;max-height:100vh;display:block;"></body>');
+    } else {
+      window.open(src, '_blank');
+    }
   }
 </script>
 
-
-<div id="lightbox-overlay" onclick="closeLightbox()" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:9999; align-items:center; justify-content:center; padding:30px; cursor:zoom-out;">
-  <img id="lightbox-img" src="" alt="확대 이미지" style="max-width:100%; max-height:100%; border-radius:8px; display:block;">
-</div>
 
 <script>
   function sendQnaSignal(e) {
@@ -808,6 +802,23 @@
   window.addEventListener('load', reportHeight);
   window.addEventListener('resize', reportHeight);
   setInterval(reportHeight, 1000);
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var links = document.querySelectorAll('a[href^="#"]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function (e) {
+        var id = this.getAttribute('href').slice(1);
+        var target = document.getElementById(id);
+        if (!target) return;
+        e.preventDefault();
+        var y = target.getBoundingClientRect().top; 
+        try {
+          window.parent.postMessage({ type: 'scrollToY', y: y }, '*');
+        } catch (err) {}
+      });
+    }
+  });
+
 </script>
 
 </body>

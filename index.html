@@ -571,6 +571,21 @@
         <div class="price">기본금(타입별) × 2</div>
         <div class="note">방송 송출 또는 수익 창출이 있는 경우 적용됩니다.</div>
       </div>
+      <div class="menu-item">
+        <div class="name">인원 추가금</div>
+        <div class="price">3~8번째 +30,000원 / 9번째~ +40,000원</div>
+        <div class="note">기본 인원(2명)은 C타입 기본금에 포함되어 있습니다. 8인까지는 1인당 30,000원, 9인째부터는 1인당 40,000원이 추가됩니다.</div>
+      </div>
+      <div class="menu-item">
+        <div class="name">수정 횟수 초과</div>
+        <div class="price">1회당 +5,000원</div>
+        <div class="note">기본 제공되는 수정 횟수(2회)를 초과할 경우, 초과 1회당 5,000원이 추가됩니다.</div>
+      </div>
+      <div class="menu-item">
+        <div class="name">복잡도 추가금</div>
+        <div class="price">상담 후 별도 안내</div>
+        <div class="note">연출·편집 난이도가 높거나 작업량이 많은 견적의 경우, 상담 시 별도의 추가금이 발생할 수 있습니다.</div>
+      </div>
     </div>
   </section>
 
@@ -773,13 +788,47 @@
   }
 
   function openLightbox(imgEl) {
-    var src = imgEl.getAttribute('src');
-    var win = window.open();
-    if (win) {
-      win.document.write('<title>썸네일 원본</title><body style="margin:0;background:#111;display:flex;align-items:center;justify-content:center;min-height:100vh;"><img src="' + src + '" style="max-width:100%;max-height:100vh;display:block;"></body>');
-    } else {
-      window.open(src, '_blank');
+    var rect = imgEl.getBoundingClientRect();
+    var clickY = rect.top; // scrolling:no라 항상 iframe 콘텐츠 기준 절대 위치
+
+    var overlay = document.getElementById('lightbox-overlay');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.id = 'lightbox-overlay';
+      overlay.style.position = 'absolute';
+      overlay.style.left = '0';
+      overlay.style.top = '0';
+      overlay.style.width = '100%';
+      overlay.style.background = 'rgba(0,0,0,0.88)';
+      overlay.style.zIndex = '9999';
+      overlay.style.display = 'flex';
+      overlay.style.justifyContent = 'center';
+      overlay.onclick = function () { overlay.style.display = 'none'; };
+      document.body.appendChild(overlay);
+
+      var img = document.createElement('img');
+      img.id = 'lightbox-img';
+      img.style.maxWidth = '90%';
+      img.style.maxHeight = '600px';
+      img.style.borderRadius = '10px';
+      img.style.display = 'block';
+      overlay.appendChild(img);
     }
+
+    overlay.style.height = document.documentElement.scrollHeight + 'px';
+
+    var img = document.getElementById('lightbox-img');
+    img.src = imgEl.getAttribute('src');
+
+    img.onload = function () {
+      var offsetTop = Math.max(0, clickY - 60);
+      img.style.position = 'absolute';
+      img.style.top = offsetTop + 'px';
+      img.style.left = '50%';
+      img.style.transform = 'translateX(-50%)';
+    };
+
+    overlay.style.display = 'flex';
   }
 </script>
 
@@ -790,7 +839,7 @@
       window.parent.postMessage({ type: 'artmugQna', number: 28138 }, '*');
     } catch (err) {}
     if (e && e.preventDefault) e.preventDefault();
-    return false; 
+    return false;
   }
 
   function reportHeight() {

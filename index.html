@@ -129,6 +129,21 @@
   }
   .hero::before{ content:none; }
   h1.hero-title{ position:relative; z-index:1; }
+  .status-badge{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:7px 14px; margin-bottom:18px; border-radius:100px;
+    background:#eef7f0; border:1px solid #cfe6d5; color:#1f5130;
+    font-size:13.5px; font-weight:600;
+  }
+  .status-dot{
+    width:8px; height:8px; border-radius:50%; background:#2fa35a;
+    box-shadow:0 0 0 0 rgba(47,163,90,0.5); animation:pulse 2s infinite;
+  }
+  @keyframes pulse{
+    0%{ box-shadow:0 0 0 0 rgba(47,163,90,0.45); }
+    70%{ box-shadow:0 0 0 7px rgba(47,163,90,0); }
+    100%{ box-shadow:0 0 0 0 rgba(47,163,90,0); }
+  }
   .eyebrow{
     font-family:var(--mono); font-size:12.5px; color:var(--text-dim);
     letter-spacing:0.08em; text-transform:uppercase;
@@ -441,6 +456,8 @@
 <main class="wrap">
 
   <section class="hero" style="border-top:none;">
+    <!-- 예약 현황: 달이 바뀌면 아래 문구만 수정하세요 -->
+    <div class="status-badge"><span class="status-dot"></span>1월부터의 작업 예약 접수 중</div>
     <div class="eyebrow">빈시선 · 커버 &amp; PV 편집</div>
     <h1 class="hero-title">당신의 노래에<br>모두의 <em>시선</em>이 <span style="white-space:nowrap;">멈출 수 있도록</span></h1>
     <div class="hero-ctas">
@@ -560,7 +577,7 @@
       <div class="type-head">
         <span class="type-name">Premium</span><span class="price-badge">프리미엄</span>
       </div>
-      <p class="type-desc">고급 디자인 + 연출 + 타이포 + 디테일 작업 타입 · 반복 구간 연출 수정 포함</p>
+      <p class="type-desc">고급 디자인 + 연출 + 타이포 + 디테일 작업 타입</p>
       <div class="reel-row">
         <div class="reel-card" onclick="playReel(this,'KNciYU4dS_0')"><img loading="lazy" src="https://i.ytimg.com/vi/KNciYU4dS_0/hqdefault.jpg" alt="Premium 예시 영상 1"><div class="reel-play">▶</div></div>
         <div class="reel-card" onclick="playReel(this,'Pf0s7r9jcZE')"><img loading="lazy" src="https://i.ytimg.com/vi/Pf0s7r9jcZE/hqdefault.jpg" alt="Premium 예시 영상 2"><div class="reel-play">▶</div></div>
@@ -610,16 +627,6 @@
         <div class="name">인원 추가금</div>
         <div class="price">3~8번째 +30,000원 / 9번째~ +40,000원</div>
         <div class="note">기본 인원(2명)은 C타입 기본금에 포함되어 있습니다. 8인까지는 1인당 30,000원, 9인째부터는 1인당 40,000원이 추가됩니다.</div>
-      </div>
-      <div class="menu-item">
-        <div class="name">수정 횟수 초과</div>
-        <div class="price">1회당 +5,000원</div>
-        <div class="note">기본 제공되는 수정 횟수(2회)를 초과할 경우, 초과 1회당 5,000원이 추가됩니다.</div>
-      </div>
-      <div class="menu-item">
-        <div class="name">반복 구간 연출 수정</div>
-        <div class="price">견적에 따라 추가금</div>
-        <div class="note">1절·2절 및 같은 음 구간은 기본적으로 반복 연출로 제작됩니다. Premium 타입은 반복 구간에도 연출 수정 및 디테일 추가가 포함되며, 그 이하 타입에서 반복 구간 연출 수정을 원하시면 견적에 따라 추가금이 발생합니다.</div>
       </div>
       <div class="menu-item">
         <div class="name">복잡도 추가금</div>

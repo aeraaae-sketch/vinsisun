@@ -296,6 +296,14 @@
   .type-pop{ font-size:12px; font-weight:700; color:#2b2b2b; }
   .type-head .reel-count{ margin-left:auto; font-size:12.5px; color:var(--text-dimmer); }
   .type-desc{ margin:6px 0 18px; color:var(--text-dim); font-size:15px; }
+  .type-reco{
+    display:inline-flex; align-items:center; gap:8px; margin:-8px 0 18px;
+    font-size:14px; color:var(--text);
+  }
+  .type-reco-k{
+    font-size:11.5px; font-weight:700; padding:3px 9px; border-radius:100px;
+    background:#1a1a1a; color:#fff;
+  }
   .reel-empty{
     padding:34px 20px; border:1px dashed #cfcfcf; border-radius:10px;
     text-align:center; color:var(--text-dim); font-size:14px; background:#fff;
@@ -507,32 +515,13 @@
 
     <div class="type-block">
       <div class="type-head">
-        <span class="type-name">Type B</span><span class="price-badge">무빙+자막</span>
-      </div>
-      <p class="type-desc">간단한 카메라 무빙 + 간단한 자막 타입</p>
-      <div class="reel-row">
-        <div class="reel-card" onclick="playReel(this,'JH_Z-ie2dKs')"><img loading="lazy" src="https://i.ytimg.com/vi/JH_Z-ie2dKs/hqdefault.jpg" alt="Type B 예시 영상 1"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'aSw8T6PMhic')"><img loading="lazy" src="https://i.ytimg.com/vi/aSw8T6PMhic/hqdefault.jpg" alt="Type B 예시 영상 2"><div class="reel-play">▶</div></div>
-      </div>
-      <div class="type-price">
-        <div class="tp-main"><span class="tp-num">₩55,000</span><span class="tp-unit">비상업용</span></div>
-        <div class="tp-info">
-          <div><span class="tp-k">영상 길이</span><span class="tp-v">영상 최대 4분 (초과 시 30초당 +5,000원)</span></div>
-          <div><span class="tp-k">작업기간</span><span class="tp-v">최대 3일</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="type-block">
-      <div class="type-head">
         <span class="type-name">Type B+</span><span class="price-badge">연출 추가</span>
       </div>
       <p class="type-desc">카메라 무빙 + 간단한 연출 + 자막 타입</p>
       <div class="reel-row">
-        <div class="reel-card" onclick="playReel(this,'FLxmpnnBgqI')"><img loading="lazy" src="https://i.ytimg.com/vi/FLxmpnnBgqI/hqdefault.jpg" alt="Type B+ 예시 영상 1"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'E5ZuGi8no_Q')"><img loading="lazy" src="https://i.ytimg.com/vi/E5ZuGi8no_Q/hqdefault.jpg" alt="Type B+ 예시 영상 2"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'5qvOO4hwpZ4')"><img loading="lazy" src="https://i.ytimg.com/vi/5qvOO4hwpZ4/hqdefault.jpg" alt="Type B+ 예시 영상 3"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'MgNK1q_eBR8')"><img loading="lazy" src="https://i.ytimg.com/vi/MgNK1q_eBR8/hqdefault.jpg" alt="Type B+ 예시 영상 4"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'H1PjQCTBGaM')"><img loading="lazy" src="https://i.ytimg.com/vi/H1PjQCTBGaM/hqdefault.jpg" alt="Type B+ 예시 영상 1"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'FLxmpnnBgqI')"><img loading="lazy" src="https://i.ytimg.com/vi/FLxmpnnBgqI/hqdefault.jpg" alt="Type B+ 예시 영상 2"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'E5ZuGi8no_Q')"><img loading="lazy" src="https://i.ytimg.com/vi/E5ZuGi8no_Q/hqdefault.jpg" alt="Type B+ 예시 영상 3"><div class="reel-play">▶</div></div>
       </div>
       <div class="type-price">
         <div class="tp-main"><span class="tp-num">₩70,000</span><span class="tp-unit">비상업용</span></div>
@@ -545,30 +534,52 @@
 
     <div class="type-block">
       <div class="type-head">
-        <span class="type-name">Type C</span><span class="price-badge">풀 디자인</span><span class="type-pop">★ 가장 많은 주문</span>
+        <span class="type-name">Type C</span><span class="price-badge">라이트 디자인</span>
+      </div>
+      <p class="type-desc">연출 + 가벼운 타이포 + 라이트 디자인 타입</p>
+      <div class="type-reco"><span class="type-reco-k">추천</span>짧은 길이의 영상이나 잔잔한 곡에 추천드려요</div>
+      <div class="reel-row">
+        <div class="reel-card" onclick="playReel(this,'f7ErjQzhyQg')"><img loading="lazy" src="https://i.ytimg.com/vi/f7ErjQzhyQg/hqdefault.jpg" alt="Type C 예시 영상 1"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'MgNK1q_eBR8')"><img loading="lazy" src="https://i.ytimg.com/vi/MgNK1q_eBR8/hqdefault.jpg" alt="Type C 예시 영상 2"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'5qvOO4hwpZ4')"><img loading="lazy" src="https://i.ytimg.com/vi/5qvOO4hwpZ4/hqdefault.jpg" alt="Type C 예시 영상 3"><div class="reel-play">▶</div></div>
+      </div>
+      <div class="type-price">
+        <div class="tp-main"><span class="tp-num">₩110,000</span><span class="tp-unit">비상업용</span></div>
+        <div class="tp-info">
+          <div><span class="tp-k">영상 길이</span><span class="tp-v">영상 최대 4분 (초과 시 30초당 +5,000원)</span></div>
+          <div><span class="tp-k">작업기간</span><span class="tp-v">최대 5일</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="type-block">
+      <div class="type-head">
+        <span class="type-name">Signature</span><span class="price-badge">시그니처</span><span class="type-pop">★ 가장 많은 주문</span>
       </div>
       <p class="type-desc">디자인 + 연출 + 타이포 혼합 타입</p>
       <div class="reel-row collapsed" id="reel-c">
-        <div class="reel-card" onclick="playReel(this,'5y9SiRVtWAo')"><img loading="lazy" src="https://i.ytimg.com/vi/5y9SiRVtWAo/hqdefault.jpg" alt="Type C 예시 영상 1"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'dcI64OFgutk')"><img loading="lazy" src="https://i.ytimg.com/vi/dcI64OFgutk/hqdefault.jpg" alt="Type C 예시 영상 2"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'8LrVU05Fk30')"><img loading="lazy" src="https://i.ytimg.com/vi/8LrVU05Fk30/hqdefault.jpg" alt="Type C 예시 영상 3"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'apgRf3Yy7t0')"><img loading="lazy" src="https://i.ytimg.com/vi/apgRf3Yy7t0/hqdefault.jpg" alt="Type C 예시 영상 4"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'8JX9FAQd31g')"><img loading="lazy" src="https://i.ytimg.com/vi/8JX9FAQd31g/hqdefault.jpg" alt="Type C 예시 영상 5"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'68H1T6Dbc40')"><img loading="lazy" src="https://i.ytimg.com/vi/68H1T6Dbc40/hqdefault.jpg" alt="Type C 예시 영상 6"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'IyN7eAXYj_g')"><img loading="lazy" src="https://i.ytimg.com/vi/IyN7eAXYj_g/hqdefault.jpg" alt="Type C 예시 영상 7"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'wjf7hSr-Lis')"><img loading="lazy" src="https://i.ytimg.com/vi/wjf7hSr-Lis/hqdefault.jpg" alt="Type C 예시 영상 8"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'VW4Ro0yJsJ0')"><img loading="lazy" src="https://i.ytimg.com/vi/VW4Ro0yJsJ0/hqdefault.jpg" alt="Type C 예시 영상 9"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'bhyBFaE2zGk')"><img loading="lazy" src="https://i.ytimg.com/vi/bhyBFaE2zGk/hqdefault.jpg" alt="Type C 예시 영상 10"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'MLw9VaruaBA')"><img loading="lazy" src="https://i.ytimg.com/vi/MLw9VaruaBA/hqdefault.jpg" alt="Type C 예시 영상 11"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'ad274VGhCOU')"><img loading="lazy" src="https://i.ytimg.com/vi/ad274VGhCOU/hqdefault.jpg" alt="Type C 예시 영상 12"><div class="reel-play">▶</div></div>
-        <div class="reel-card" onclick="playReel(this,'0WA2NX4kPSI')"><img loading="lazy" src="https://i.ytimg.com/vi/0WA2NX4kPSI/hqdefault.jpg" alt="Type C 예시 영상 13"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'IQ3iC0-vzfQ')"><img loading="lazy" src="https://i.ytimg.com/vi/IQ3iC0-vzfQ/hqdefault.jpg" alt="Signature 예시 영상 1"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'rwy4_7IOXME')"><img loading="lazy" src="https://i.ytimg.com/vi/rwy4_7IOXME/hqdefault.jpg" alt="Signature 예시 영상 2"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'5y9SiRVtWAo')"><img loading="lazy" src="https://i.ytimg.com/vi/5y9SiRVtWAo/hqdefault.jpg" alt="Signature 예시 영상 3"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'dcI64OFgutk')"><img loading="lazy" src="https://i.ytimg.com/vi/dcI64OFgutk/hqdefault.jpg" alt="Signature 예시 영상 4"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'8LrVU05Fk30')"><img loading="lazy" src="https://i.ytimg.com/vi/8LrVU05Fk30/hqdefault.jpg" alt="Signature 예시 영상 5"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'apgRf3Yy7t0')"><img loading="lazy" src="https://i.ytimg.com/vi/apgRf3Yy7t0/hqdefault.jpg" alt="Signature 예시 영상 6"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'8JX9FAQd31g')"><img loading="lazy" src="https://i.ytimg.com/vi/8JX9FAQd31g/hqdefault.jpg" alt="Signature 예시 영상 7"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'68H1T6Dbc40')"><img loading="lazy" src="https://i.ytimg.com/vi/68H1T6Dbc40/hqdefault.jpg" alt="Signature 예시 영상 8"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'IyN7eAXYj_g')"><img loading="lazy" src="https://i.ytimg.com/vi/IyN7eAXYj_g/hqdefault.jpg" alt="Signature 예시 영상 9"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'wjf7hSr-Lis')"><img loading="lazy" src="https://i.ytimg.com/vi/wjf7hSr-Lis/hqdefault.jpg" alt="Signature 예시 영상 10"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'VW4Ro0yJsJ0')"><img loading="lazy" src="https://i.ytimg.com/vi/VW4Ro0yJsJ0/hqdefault.jpg" alt="Signature 예시 영상 11"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'bhyBFaE2zGk')"><img loading="lazy" src="https://i.ytimg.com/vi/bhyBFaE2zGk/hqdefault.jpg" alt="Signature 예시 영상 12"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'MLw9VaruaBA')"><img loading="lazy" src="https://i.ytimg.com/vi/MLw9VaruaBA/hqdefault.jpg" alt="Signature 예시 영상 13"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'ad274VGhCOU')"><img loading="lazy" src="https://i.ytimg.com/vi/ad274VGhCOU/hqdefault.jpg" alt="Signature 예시 영상 14"><div class="reel-play">▶</div></div>
+        <div class="reel-card" onclick="playReel(this,'0WA2NX4kPSI')"><img loading="lazy" src="https://i.ytimg.com/vi/0WA2NX4kPSI/hqdefault.jpg" alt="Signature 예시 영상 15"><div class="reel-play">▶</div></div>
       </div>
       <button type="button" class="reel-more" onclick="expandReels(this,'reel-c')">영상 더보기 ▾</button>
       <div class="type-price">
         <div class="tp-main"><span class="tp-num">₩150,000</span><span class="tp-unit">비상업용</span></div>
         <div class="tp-info">
           <div><span class="tp-k">영상 길이</span><span class="tp-v">영상 최대 4분 (초과 시 30초당 +5,000원)</span></div>
-          <div><span class="tp-k">작업기간</span><span class="tp-v">최대 5일</span></div>
+          <div><span class="tp-k">작업기간</span><span class="tp-v">상담 후 협의</span></div>
         </div>
       </div>
     </div>
@@ -626,7 +637,7 @@
       <div class="menu-item">
         <div class="name">인원 추가금</div>
         <div class="price">3~8번째 +30,000원 / 9번째~ +40,000원</div>
-        <div class="note">기본 인원(2명)은 C타입 기본금에 포함되어 있습니다. 8인까지는 1인당 30,000원, 9인째부터는 1인당 40,000원이 추가됩니다.</div>
+        <div class="note">기본 인원(2명)은 기본금에 포함되어 있습니다. 8인까지는 1인당 30,000원, 9인째부터는 1인당 40,000원이 추가됩니다.</div>
       </div>
       <div class="menu-item">
         <div class="name">복잡도 추가금</div>
